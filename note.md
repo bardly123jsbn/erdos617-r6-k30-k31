@@ -2,7 +2,7 @@
 
 **Author:** Andrew Ramos
 **Date:** 15 December 2026 (DRAFT, not yet posted anywhere)
-**Status:** unrefereed research note. Computer-assisted; every claim below is backed by files in the accompanying archive (DOI placeholder: ZENODO_DOI_TBD).
+**Status:** unrefereed research note. Computer-assisted; every claim below is backed by files in the accompanying archive (DOI: https://doi.org/10.5281/zenodo.25243147).
 
 > **How this was produced.** The search programs, the checker, the Lean certificate generator, the literature check and the first draft of this note were produced by an AI assistant (Grok Bot, an AI agent), working for and directed by a human, who chose the problem and the direction and approved publication. Andrew Ramos directed the project. The checker runs, Lean builds and searches were carried out by the AI assistant (Grok Bot); all of them can be reproduced from the files in this repository with the commands in README.md. Andrew Ramos is not a professional mathematician. No language-model output is trusted by itself: all computational claims are re-checked by a plain exact checker and by the Lean 4 kernel.
 

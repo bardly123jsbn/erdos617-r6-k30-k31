@@ -1,6 +1,6 @@
 # Balanced 6-colourings of K_30 and K_31 (Erdős Problem 617, r = 6): data, checker, Lean certificates
 
-Author: Andrew Ramos. DOI: ZENODO_DOI_TBD. Licence: CC-BY-4.0 (see LICENSE.txt).
+Author: Andrew Ramos. DOI: https://doi.org/10.5281/zenodo.25243147. Licence: CC-BY-4.0 (see LICENSE.txt).
 
 A *balanced 6-colouring of K_n* colours the edges of the complete graph on n vertices with 6 colours so that every 7 vertices see all 6 colours. This archive contains explicit balanced 6-colourings of K_30 and K_31 (two different ones), an exact checker, Lean 4 kernel certificates, and the programs that found them. The note (note.pdf / note.md) explains the background, what is and is not claimed, the credit to prior work, and the AI assistance. **It does not say anything about K_36, which remains open.**
 
@@ -77,7 +77,7 @@ c17b9a0ca3f646def6fb82424797b212e5e6598c2d8d0cfce7e9f6e428a6f284  lean/Balanced6
 d9560ff08295fa93eb2d877168e6a9b0aed4767efd374169662cb4612109a078  lean/Balanced617/Witness_r6_n31.lean
 8cc1355c952d550fd1388abf2bbbe5ddab764bd9dfe981595fcc07f6a57ce0dd  lean/Balanced617/Witness_r6_n31_Z5.lean
 3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71  lean/lean-toolchain
-69fdd83605b9e91b40af5b9933ab2d82dfbe26c823b1870433fa6ec29fb72ed6  note.pdf
+745b1fa7531bab97239e43101bc6fcb4071c0071e478e60767c35209aa0f541a  note.pdf
 ~~~
 
 The full list of every file is in SHA256SUMS.txt (check with: sha256sum -c SHA256SUMS.txt from this directory).
