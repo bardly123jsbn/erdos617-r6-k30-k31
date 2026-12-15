@@ -1,0 +1,7 @@
+witnesses/witness_r6_n30_Z6.json  fast: VALID: balanced 6-colouring of K_30   brute: VALID: balanced 6-colouring of K_30
+witnesses/witness_r6_n31_Z15.json  fast: VALID: balanced 6-colouring of K_31   brute: VALID: balanced 6-colouring of K_31
+witnesses/witness_r6_n31_Z5.json  fast: VALID: balanced 6-colouring of K_31   brute: VALID: balanced 6-colouring of K_31
+witnesses/supplementary/witness_r6_n26_AG25plus1.json  fast: VALID: balanced 6-colouring of K_26   brute: VALID: balanced 6-colouring of K_26
+witnesses/supplementary/witness_r6_n27_AG25ext.json  fast: VALID: balanced 6-colouring of K_27   brute: VALID: balanced 6-colouring of K_27
+witnesses/supplementary/witness_r6_n28_AG25ext.json  fast: VALID: balanced 6-colouring of K_28   brute: VALID: balanced 6-colouring of K_28
+witnesses/supplementary/witness_r6_n29_AG25ext.json  fast: VALID: balanced 6-colouring of K_29   brute: VALID: balanced 6-colouring of K_29

@@ -1,0 +1,16 @@
+### Witness_r6_n31_ax.lean start Tue Dec 15 07:06:08 EST 2026
+4098225ae180cff3fe3526e6e98f7fa7104ebd5e299ef026794a502eb538c8a2  Balanced617/P617/Witness_r6_n31_ax.lean
+exit=0  wall=96s  peak_rss_MB=13295
+--- output:
+'P617Cert.Witness_r6_n31.fc_shape_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- end output
+### Witness_r6_n30.lean start Tue Dec 15 07:07:44 EST 2026
+bb193d75a4703a85078b936025aec4647e70fa30b35576c97d4aae5d033f2418  Balanced617/P617/Witness_r6_n30.lean
+exit=0  wall=78s  peak_rss_MB=13325
+--- output:
+--- end output
+### Witness_r6_n31.lean start Tue Dec 15 07:09:02 EST 2026
+be3d086cf64311cecf5f0051f289afeb149da2ce029682f6f0dea524a8cd1089  Balanced617/P617/Witness_r6_n31.lean
+exit=0  wall=84s  peak_rss_MB=12938
+--- output:
+--- end output

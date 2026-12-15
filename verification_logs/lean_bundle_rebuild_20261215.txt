@@ -1,0 +1,14 @@
+toolchain: leanprover/lean4:v4.33.1  Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+### lake build Balanced617.Basic
+✔ [8706/8706] Built Balanced617.Basic (7.8s)
+Build completed successfully (8706 jobs).
+wall=14s
+### Witness_r6_n30.lean  sha256=c17b9a0ca3f646def6fb82424797b212e5e6598c2d8d0cfce7e9f6e428a6f284
+exit=0 wall=68s peak_rss_MB=13219
+'P617Cert.Witness_r6_n30.fc_shape_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+### Witness_r6_n31.lean  sha256=d9560ff08295fa93eb2d877168e6a9b0aed4767efd374169662cb4612109a078
+exit=0 wall=87s peak_rss_MB=13162
+'P617Cert.Witness_r6_n31.fc_shape_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+### Witness_r6_n31_Z5.lean  sha256=8cc1355c952d550fd1388abf2bbbe5ddab764bd9dfe981595fcc07f6a57ce0dd
+exit=0 wall=87s peak_rss_MB=13350
+'P617Cert.Witness_r6_n31_Z5.fc_shape_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "title": "Balanced 6-colourings of K_30 and K_31 (Erdős Problem 617, r = 6): witnesses, exact checker and Lean 4 kernel certificates",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "<p>Explicit balanced 6-colourings of the complete graphs K_30 and K_31 (two non-isomorphic colourings on 31 vertices): every set of 7 vertices sees all 6 colours. This shows N(6) ≥ 31 for the balanced-colouring number related to Erdős Problem 617 (Erdős–Gyárfás 1999). The previous best public lower bound we could find was K_28 with a witness (and a claimed, unpublished K_29) in the nwinter/erdos-617-r5 repository, which also contains the 6-direction affine-plane construction on 25 and 26 vertices; K_27 to K_29 in this archive are not new. Colourings were found by SAT search restricted to symmetric colourings (Z_6, Z_15 with a colour permutation, Z_5), and verified by an exact checker (two methods plus a third script) and by Lean 4 kernel certificates (decide +kernel; axioms propext, Classical.choice, Quot.sound only).</p><p>The archive also records negative search evidence for 32 vertices; this is restricted to symmetric classes and is <b>not</b> exhaustive. Whether K_36 has a balanced 6-colouring remains open, and nothing here bears on the claimed (unrefereed) proof that K_37 has none.</p><p><b>AI assistance:</b> the search programs, checker, Lean certificate generator, literature check and first draft of the note were produced by an AI assistant (Grok Bot) directed by the human author; see section 9 of the note. Unrefereed, computer-assisted.</p>",
+    "creators": [
+      {
+        "name": "Ramos, Andrew"
+      }
+    ],
+    "keywords": [
+      "Erdős problem 617",
+      "Erdős–Gyárfás conjecture",
+      "balanced colouring",
+      "edge colouring of complete graphs",
+      "weakened Ramsey number",
+      "complementary Ramsey number",
+      "SAT solving",
+      "Lean 4",
+      "computer-assisted proof",
+      "AI-assisted mathematics"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "1.0.0",
+    "related_identifiers": [
+      {
+        "identifier": "arXiv:2610.24484",
+        "relation": "cites",
+        "scheme": "arxiv",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "10.1016/S0012-365X(98)00323-9",
+        "relation": "cites",
+        "scheme": "doi",
+        "resource_type": "publication-article"
+      },
+      {
+        "identifier": "10.5281/zenodo.21480797",
+        "relation": "cites",
+        "scheme": "doi",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "10.5281/zenodo.22068988",
+        "relation": "cites",
+        "scheme": "doi",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "https://github.com/nwinter/erdos-617-r5",
+        "relation": "cites",
+        "scheme": "url",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "https://github.com/privatedick/erdos617-k36-notes",
+        "relation": "cites",
+        "scheme": "url",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "https://www.erdosproblems.com/617",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/bardly123jsbn/erdos617-r6-k30-k31",
+        "relation": "isSupplementedBy",
+        "scheme": "url",
+        "resource_type": "software"
+      }
+    ],
+    "notes": "Not peer reviewed. The only claimed new results are the existence of balanced 6-colourings of K_30 and K_31; K_26 to K_29 in supplementary/ are prior art. Andrew Ramos directed the project. The checker runs, Lean builds and searches were carried out by the AI assistant (Grok Bot); all of them can be reproduced from the files in this repository with the commands in README.md. Andrew Ramos is not a professional mathematician."
+  }
+}

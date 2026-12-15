@@ -1,0 +1,8 @@
+### Witness_r6_n30_ax.lean Tue Dec 15 07:04:19 EST 2026
+d01d03c7e9ca9de780c7a3e1babb1df14c2d10652ea642917297bae790b77bb3  Balanced617/P617/Witness_r6_n30_ax.lean
+'P617Cert.Witness_r6_n30.fc_shape_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m32.554s
+user	1m4.886s
+sys	0m14.380s
+exit=0

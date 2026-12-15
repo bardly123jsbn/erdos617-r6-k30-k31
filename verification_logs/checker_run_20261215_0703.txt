@@ -1,0 +1,42 @@
+=== r6search/r6_n30.json  sha256=ccf6d6115525e463dae626aafe9169310eac4f70b78fa42d20a99fea4cef7787
+--- fast
+VALID: balanced 6-colouring of K_30
+
+real	0m0.044s
+user	0m0.040s
+sys	0m0.004s
+exit=0
+--- brute
+VALID: balanced 6-colouring of K_30
+
+real	0m1.667s
+user	0m1.663s
+sys	0m0.004s
+=== r6search/r6_n31.json  sha256=bc6c6248e4dcb071798f89e7460c1a72449c71d3ccda787117092d95ecd8f310
+--- fast
+VALID: balanced 6-colouring of K_31
+
+real	0m0.052s
+user	0m0.043s
+sys	0m0.009s
+exit=0
+--- brute
+VALID: balanced 6-colouring of K_31
+
+real	0m2.191s
+user	0m2.186s
+sys	0m0.004s
+=== r6search/witness/sp_affine1_5_6_1_1_012345.json  sha256=7ee9a674b34196281e5be725994833d00d248a756df1b3f7b6ecdc401af18caa
+--- fast
+VALID: balanced 6-colouring of K_31
+
+real	0m0.052s
+user	0m0.044s
+sys	0m0.008s
+exit=0
+--- brute
+VALID: balanced 6-colouring of K_31
+
+real	0m2.150s
+user	0m2.145s
+sys	0m0.004s
