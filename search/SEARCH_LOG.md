@@ -48,3 +48,7 @@ All compute on the box (8 cores). Times ET (UTC-5). Judge: ../checker.py only.
 | 19:49 | Lean kernel certs, box idle (decide +kernel, no native_decide), files + #print axioms | 30, 31 | 74 s / 104 s (n=31 peaks ~12.6 GB RAM) | BOTH COMPILE, 0 errors; fc_shape_fails depends only on [propext, Classical.choice, Quot.sound]. Split-by-colour fallback (Witness_r6_n31_split.lean) prepared but not needed, not compiled |
 
 | 21:00 | overnight.sh started 20:58 (setsid nohup, box only): 32 jobs = 16 x N=32, 1 x N=33 (15+15+3 (01234)), 15 x N=36 (9^4 (012), 9^4 (012)(345), 6^6 (012)(345), the 5 Z6xZ6 setup failures now built with genfull2big MAXG=200000, 7 Z6xZ6 timeouts); 7 kissat at a time, memory gate 80% of RAM; hard stop 06:45 Dec 15. Results: overnight/RESULTS.tsv, finds: overnight/FOUND.txt. First results: 32 Z2 2^16 (01)(23) UNSAT (24 s), 32 Z2 2^15+1+1 (01)(23) UNSAT (22 s) | 32,33,36 | overnight | running |
+
+| 2026-12-15 | Gemini: 4-partial-MOLS(6) + 2-colour CaDiCaL CEGAR (`D:\math-rag\erdos617_attack\mols_cegar.py`, `mols3_cegar.py`), 20 drop patterns each | 31-34 | 0.15 s/job | all UNSAT |
+| 2026-12-15 | Gemini: 1,424 non-abelian/Platonic group-action CEGAR jobs (`platonic_sat.py`: A5=PSL(2,5) on P^1(F5), S4, A4, D8, D6, D5, Q8, Z2^3) | 32-36 | 144 s total | 1,264 UNSAT, 160 TIMEOUT (8 s cap) |
+| 2026-12-15 | Gemini: Numba Full-CNF + CaDiCaL 1.9.5 (`platonic_fullcnf.py`) on 27 surviving K_32 non-abelian targets | 32 | 4-10 s (UNSAT), 120 s cap | 20 UNSAT (up to 2.45M clauses), 7 undecided (D5 rot5_ref, A4 Z3_half, Q8 V4_pairs, Z2^3 id) |
